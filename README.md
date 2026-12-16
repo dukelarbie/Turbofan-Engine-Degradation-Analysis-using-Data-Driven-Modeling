@@ -1,0 +1,6 @@
+ The study investigates whether the dominant degradation behavior of a turbofan engine can be captured by a low-dimensional dynamical system and compares two complementary identification strategies: 
+ Dynamic Mode Decomposition (DMD), which approximates the system as a linear operator in a reduced subspace, and Sparse Identification of Nonlinear Dynamics (SINDy), which recovers an explicit sparse governing equation from a candidate function library. 
+Results show that SINDy outperforms DMD in RUL prediction accuracy on three of four subsets (RMSE of 21.7 vs 38.5 cycles on FD001), while using only 6 active library terms out of 30 candidates. DMD demonstrates greater robustness on the 
+multi-condition FD002 subset where SINDy's sparse identification degenerates due to signal amplitude suppression from condition normalization. DMD eigenvalues cluster consistently at 
+magnitudes of 0.91-0.95 along the positive real axis, confirming that turbofan degradation in the normalized PCA space behaves as a slowly decaying monotonic linear system. These results highlight 
+a fundamental trade-off: the normalizations required to isolate degradation from operating condition variance reduces signal amplitude, undermining SINDy's ability to identify governing terms in multi condition settings.
